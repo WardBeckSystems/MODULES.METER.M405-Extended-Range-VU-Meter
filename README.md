@@ -17,6 +17,8 @@ Ward-Beck Systems M405, 1968|1. Wiki page: [M405 on WBSps.ca](https://wardbecksy
 
 **For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1975 - M405 - 005.jpg](MANUALS/1975%20-%20M405%20-%20005.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
